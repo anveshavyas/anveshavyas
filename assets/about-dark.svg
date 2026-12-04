@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="270" viewBox="0 0 440 270" role="img" aria-label="ABOUT">
+  <style>
+    .eyebrow { font: 600 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: 1.8px; fill: #c2abaa; }
+    .lead { font: 600 19px 'Source Serif 4', 'Source Serif Pro', Georgia, 'Times New Roman', serif; fill: #f5f5f5; }
+    .k { font: 600 12.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #b3b3b3; }
+    .v { font: 400 12.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f5f5f5; }
+    .code { font: 400 12.5px ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; fill: #f5f5f5; white-space: pre; }
+    
+  </style>
+  <rect x="0.5" y="0.5" width="439" height="269" rx="14" fill="#141414" stroke="#f5f5f524"/>
+  <text x="28" y="38" class="eyebrow">ABOUT</text>
+  <text x="28" y="74" class="lead">B.Tech CS-AIML student at VIT Pune</text>
+  <line x1="28" x2="412" y1="86" y2="86" stroke="#f5f5f512"/>
+  <text x="28" y="104" class="k">Now</text>
+  <text x="112" y="104" class="v">Exploring Generative AI, RAG and Deep Learning</text>
+  <line x1="28" x2="412" y1="116" y2="116" stroke="#f5f5f512"/>
+  <text x="28" y="134" class="k">Interests</text>
+  <text x="112" y="134" class="v">NLP, Computer Vision and Data Science</text>
+  <line x1="28" x2="412" y1="146" y2="146" stroke="#f5f5f512"/>
+  <text x="28" y="164" class="k">Role</text>
+  <text x="112" y="164" class="v">AIML Secretary, Computer Society of India, VIT Pune</text>
+  <line x1="28" x2="412" y1="176" y2="176" stroke="#f5f5f512"/>
+  <text x="28" y="194" class="k">Goal</text>
+  <text x="112" y="194" class="v">Real-world AI research and applications</text>
+  <line x1="28" x2="412" y1="206" y2="206" stroke="#f5f5f512"/>
+  <text x="28" y="224" class="k">Fun fact</text>
+  <text x="112" y="224" class="v">I believe AI will revolutionize how we solve</text>
+  <text x="112" y="241" class="v">complex problems</text>
+</svg>

@@ -21,35 +21,16 @@
 
 ### About
 
-<table>
-<tr>
-<td width="55%" valign="top">
-
-**B.Tech CS-AIML** student at **VIT Pune**, passionate about Artificial Intelligence and Machine Learning.
-
-- **Now:** exploring Generative AI, RAG and Deep Learning
-- **Interests:** NLP, Computer Vision and Data Science
-- **Role:** AIML Secretary, Computer Society of India, VIT Pune
-- **Goal:** contributing to real-world AI research and applications
-- **Fun fact:** I believe AI will revolutionize how we solve complex problems
-
-</td>
-<td width="45%" valign="top">
-
-```python
-class Anvesha:
-    studying = "B.Tech CS-AIML @ VIT Pune"
-    role     = "AIML Secretary, CSI VIT Pune"
-    focus    = ["Gen AI", "RAG", "LLMs",
-                "Deep Learning", "NLP", "CV"]
-
-    def mission(self):
-        return "AI that creates real-world impact"
-```
-
-</td>
-</tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anveshavyas/anveshavyas/main/assets/about-dark.svg" />
+    <img alt="About: B.Tech CS-AIML student at VIT Pune. Now exploring Generative AI, RAG and Deep Learning. Interests: NLP, Computer Vision and Data Science. Role: AIML Secretary, Computer Society of India, VIT Pune. Goal: real-world AI research and applications." src="https://raw.githubusercontent.com/anveshavyas/anveshavyas/main/assets/about-light.svg" width="49%" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anveshavyas/anveshavyas/main/assets/code-dark.svg" />
+    <img alt="class Anvesha: studying B.Tech CS-AIML at VIT Pune; role AIML Secretary, CSI VIT Pune; focus Gen AI, RAG, LLMs, Deep Learning, NLP, CV" src="https://raw.githubusercontent.com/anveshavyas/anveshavyas/main/assets/code-light.svg" width="49%" />
+  </picture>
+</p>
 
 ### Stack
 
