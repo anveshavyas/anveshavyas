@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="270" viewBox="0 0 440 270" role="img" aria-label="ABOUT">
   <style>
-    .eyebrow { font: 600 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: 1.8px; fill: #c2abaa; }
+    .eyebrow { font: 600 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: 1.8px; fill: #f8c8dc; }
     .lead { font: 600 19px 'Source Serif 4', 'Source Serif Pro', Georgia, 'Times New Roman', serif; fill: #f5f5f5; }
     .k { font: 600 12.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #b3b3b3; }
     .v { font: 400 12.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f5f5f5; }

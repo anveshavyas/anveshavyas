@@ -34,14 +34,14 @@ query($login: String!) {
 
 THEMES = {
     "light": {
-        "bg": "#fcf9f4", "border": "#3a2a1a26", "ink": "#0b0b0b", "soft": "#4a4038",
-        "faint": "#6f655b", "accent": "#725858", "track": "#efe8dd",
-        "bars": ["#725858", "#185c4b", "#283584", "#8f877d", "#a03f2f", "#c2a38a"],
+        "bg": "#fffafc", "border": "#e8b4c840", "ink": "#0b0b0b", "soft": "#4a4038",
+        "faint": "#6f655b", "accent": "#c76b92", "track": "#fbe4ee",
+        "bars": ["#f4a6c1", "#a8d8c8", "#b9c6f2", "#f9d7b5", "#d9c5f0", "#e6d3c9"],
     },
     "dark": {
         "bg": "#141414", "border": "#f5f5f524", "ink": "#f5f5f5", "soft": "#b3b3b3",
-        "faint": "#808080", "accent": "#c2abaa", "track": "#1f1f1f",
-        "bars": ["#987a79", "#5cbc9c", "#8c97e0", "#a3a3a3", "#e2806e", "#d9c2a7"],
+        "faint": "#808080", "accent": "#f8c8dc", "track": "#1f1f1f",
+        "bars": ["#f8c8dc", "#a8e0cc", "#c3cdf7", "#faddbf", "#dccaf3", "#e9d9cf"],
     },
 }
 
