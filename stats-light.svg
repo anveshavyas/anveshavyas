@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="210" viewBox="0 0 440 210" role="img" aria-label="At a glance">
+  <style>
+    .eyebrow { font: 600 11px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; letter-spacing: 1.8px; fill: #c76b92; text-transform: uppercase; }
+    .num { font: 600 30px 'Source Serif 4', 'Source Serif Pro', Georgia, 'Times New Roman', serif; fill: #0b0b0b; }
+    .label { font: 400 12.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #4a4038; }
+    .legend { font: 500 12.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #0b0b0b; }
+    .pct { font: 400 12.5px Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #6f655b; }
+    .rise { animation: rise .7s ease-out both; }
+    @keyframes rise { from { transform: translateY(6px); } to { transform: translateY(0); } }
+  </style>
+  <rect x="0.5" y="0.5" width="439" height="209" rx="14" fill="#fffafc" stroke="#e8b4c840"/>
+  <text x="28" y="38" class="eyebrow">At a glance</text>
+  <g class="rise" style="animation-delay:0.00s"><text x="28" y="86" class="num">8</text><text x="28" y="108" class="label">Public projects</text></g>
+  <g class="rise" style="animation-delay:0.12s"><text x="238" y="86" class="num">26</text><text x="238" y="108" class="label">Contributions, last 12 months</text></g>
+  <g class="rise" style="animation-delay:0.24s"><text x="28" y="154" class="num">20</text><text x="28" y="176" class="label">Commits, last 12 months</text></g>
+  <g class="rise" style="animation-delay:0.36s"><text x="238" y="154" class="num">2024</text><text x="238" y="176" class="label">Building on GitHub since</text></g>
+</svg>
